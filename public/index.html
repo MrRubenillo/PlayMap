@@ -156,7 +156,9 @@
       border-color: #10b981;
     }
     .code-box {
+      box-sizing: border-box;
       width: 100%;
+      max-width: 100%;
       background: #020617;
       color: #93c5fd;
       border: 1px solid rgba(148, 163, 184, 0.2);
@@ -164,6 +166,8 @@
       padding: 12px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 12px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
       word-break: break-all;
       user-select: all;
     }
